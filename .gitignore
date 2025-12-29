@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Build output
+/dist
+/dist-ssr
+
+# Env
+.env
+.env.*
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Tooling/cache
+.vite
+coverage
+.nyc_output
+.eslintcache
+*.tsbuildinfo
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Workspace-specific (project is in a subfolder)
+/nod-car-rent/node_modules/
+/nod-car-rent/dist
+/nod-car-rent/dist-ssr
+/nod-car-rent/.vite
+/nod-car-rent/.env
+/nod-car-rent/.env.*
