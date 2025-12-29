@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unique - Premium Car Rental</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+
+        .premium-card {
+            background: #ffffff;
+            border-radius: 24px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+        }
+
+        .car-float {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .bg-pattern {
+            background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="max-w-7xl mx-auto premium-card overflow-hidden bg-white min-h-screen">
+        
+        <!-- Navigation -->
+        <nav class="flex justify-between items-center px-12 py-8">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-black rounded-full flex items-center justify-center">
+                    <div class="w-4 h-4 border-2 border-white rounded-full"></div>
+                </div>
+                <span class="text-xl font-bold">Unique</span>
+            </div>
+            <div class="hidden md:flex gap-8 text-sm font-medium text-gray-600">
+                <a href="#" class="hover:text-black">About Us</a>
+                <a href="#" class="hover:text-black">Cars</a>
+                <a href="#" class="hover:text-black">Futures</a>
+                <a href="#" class="hover:text-black">Help</a>
+            </div>
+            <button class="bg-black text-white px-6 py-2.5 rounded-full text-sm flex items-center gap-2 hover:bg-gray-800 transition">
+                <i class="fab fa-apple"></i> Download App
+            </button>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="relative px-12 pt-10 pb-20 bg-pattern">
+            <div class="grid grid-cols-1 lg:grid-cols-2 items-center">
+                <div class="z-10">
+                    <span class="text-gray-400 font-medium mb-2 block">Unique</span>
+                    <h1 class="text-6xl md:text-7xl font-extrabold leading-tight mb-8">
+                        Premium<br>Car Rental<br>in New York
+                    </h1>
+                    <p class="text-gray-500 max-w-sm text-lg leading-relaxed">
+                        Don't deny yourself the pleasure of driving the best premium cars from around the world here and now.
+                    </p>
+                </div>
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=800" 
+                         alt="Silver Porsche" 
+                         class="car-float drop-shadow-2xl">
+                </div>
+            </div>
+
+            <!-- Brand Logos -->
+            <div class="mt-20 flex flex-wrap justify-between items-center gap-8 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+                <i class="fab fa-laravel text-3xl"></i>
+                <i class="fas fa-gem text-3xl"></i>
+                <i class="fas fa-bolt text-3xl"></i>
+                <i class="fas fa-shield-alt text-3xl"></i>
+                <i class="fas fa-crown text-3xl"></i>
+                <i class="fas fa-star text-3xl"></i>
+                <div class="w-10 h-10 border rounded-full flex items-center justify-center text-gray-400">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modern App Section -->
+        <section class="bg-gray-50 px-12 py-24 flex flex-col md:flex-row items-center gap-16">
+            <div class="w-full md:w-1/2 flex justify-center gap-4">
+                <div class="w-64 h-[500px] bg-black rounded-[3rem] border-[8px] border-gray-800 shadow-2xl overflow-hidden relative car-float" style="animation-delay: 1s">
+                    <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&q=80&w=400" class="absolute inset-0 object-cover opacity-80" alt="App interface">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black p-6 flex flex-col justify-end text-white">
+                        <p class="text-xs uppercase tracking-widest opacity-70">Location</p>
+                        <h4 class="text-xl font-bold">Tesla Model S</h4>
+                    </div>
+                </div>
+                <div class="w-64 h-[500px] bg-white rounded-[3rem] border-[8px] border-gray-100 shadow-2xl mt-12 car-float">
+                   <div class="p-6">
+                        <div class="flex justify-between items-center mb-6">
+                            <i class="fas fa-bars"></i>
+                            <div class="w-8 h-8 rounded-full bg-gray-100"></div>
+                        </div>
+                        <h4 class="font-bold mb-4">Select Car</h4>
+                        <div class="space-y-4">
+                            <div class="p-4 border rounded-2xl bg-gray-50">
+                                <p class="text-xs font-bold">Lexus LC</p>
+                                <p class="text-[10px] text-gray-400">06:28 mins away</p>
+                            </div>
+                        </div>
+                   </div>
+                </div>
+            </div>
+            <div class="w-full md:w-1/2">
+                <span class="text-xs font-bold tracking-widest text-gray-400 uppercase">Convenient Interaction</span>
+                <h2 class="text-5xl font-bold mt-4 mb-8">Modern App</h2>
+                <p class="text-gray-500 text-lg leading-relaxed mb-10 max-w-md">
+                    We developed a simple and functional app. It is built in such a way as to simplify the problem of the car selection and rental process. View the location, statement, and other information about each of the vehicles in one click.
+                </p>
+                <button class="bg-black text-white px-8 py-4 rounded-full font-bold flex items-center gap-3 hover:scale-105 transition">
+                    <i class="fab fa-apple text-xl"></i> Download App
+                </button>
+            </div>
+        </section>
+
+        <!-- Our Vehicle Fleet -->
+        <section class="px-12 py-24">
+            <div class="text-center mb-16">
+                <span class="text-xs font-bold tracking-widest text-gray-400 uppercase">Only the best cars</span>
+                <h2 class="text-5xl font-bold mt-4 mb-6">Our Vehicle Fleet</h2>
+                <p class="text-gray-500 max-w-xl mx-auto">
+                    We provide our customers with the most incredible driving emotions. That's why we have only world-class cars in our fleet.
+                </p>
+            </div>
+
+            <!-- Filters -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12">
+                <button class="px-6 py-2 border rounded-full text-sm font-medium hover:bg-black hover:text-white transition">Premium</button>
+                <button class="px-6 py-2 border rounded-full text-sm font-medium hover:bg-black hover:text-white transition">Coupe</button>
+                <button class="px-6 py-2 bg-black text-white rounded-full text-sm font-medium">Hypercars</button>
+                <button class="px-6 py-2 border rounded-full text-sm font-medium hover:bg-black hover:text-white transition">Sportcar</button>
+                <button class="px-6 py-2 border rounded-full text-sm font-medium hover:bg-black hover:text-white transition">Cabriolet</button>
+                <button class="px-6 py-2 border rounded-full text-sm font-medium hover:bg-black hover:text-white transition">Limousines</button>
+            </div>
+
+            <!-- Car Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="aspect-[4/3] rounded-3xl overflow-hidden bg-gray-100 group">
+                    <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="aspect-[4/3] rounded-3xl overflow-hidden bg-gray-100 group">
+                    <img src="https://images.unsplash.com/photo-1525609004556-c46c7d6cf048?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="aspect-[4/3] rounded-3xl overflow-hidden bg-gray-100 group">
+                    <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+            </div>
+            <div class="mt-12 text-center">
+                <button class="px-8 py-3 border rounded-full font-bold inline-flex items-center gap-2 hover:bg-gray-50 transition">
+                    Show All (83 models) <i class="fas fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- Key Features -->
+        <section class="px-12 py-24 bg-gray-50">
+            <div class="mb-16">
+                <span class="text-xs font-bold tracking-widest text-gray-400 uppercase">Taking care of every client</span>
+                <h2 class="text-5xl font-bold mt-4 mb-6">Key Features</h2>
+                <p class="text-gray-500 max-w-md">
+                    We are all about our client's comfort and safety. That's why we provide the best service you can imagine.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="p-8 bg-white rounded-[2rem] hover:shadow-xl transition cursor-default">
+                    <div class="w-12 h-12 bg-gray-100 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="far fa-clock text-xl"></i>
+                    </div>
+                    <h4 class="font-bold text-lg leading-tight">24-hour car delivery</h4>
+                </div>
+                <div class="p-8 bg-white rounded-[2rem] hover:shadow-xl transition cursor-default">
+                    <div class="w-12 h-12 bg-gray-100 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-headset text-xl"></i>
+                    </div>
+                    <h4 class="font-bold text-lg leading-tight">24/7 technical support</h4>
+                </div>
+                <div class="p-8 bg-white rounded-[2rem] hover:shadow-xl transition cursor-default">
+                    <div class="w-12 h-12 bg-gray-100 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-bolt text-xl"></i>
+                    </div>
+                    <h4 class="font-bold text-lg leading-tight">All models have a premium package</h4>
+                </div>
+                <div class="p-8 bg-white rounded-[2rem] hover:shadow-xl transition cursor-default">
+                    <div class="w-12 h-12 bg-gray-100 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-shield-alt text-xl"></i>
+                    </div>
+                    <h4 class="font-bold text-lg leading-tight">Absolute confidentiality</h4>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="p-12">
+            <div class="bg-black text-white rounded-[3rem] p-16 text-center relative overflow-hidden">
+                <div class="absolute inset-0 opacity-20 bg-pattern"></div>
+                <h2 class="text-5xl font-bold mb-6 relative">Drive with Unique Today</h2>
+                <p class="text-gray-400 mb-10 max-w-md mx-auto relative">Get the app to explore the world of premium cars - that's exciting</p>
+                <button class="bg-white text-black px-8 py-4 rounded-full font-bold flex items-center gap-3 mx-auto relative hover:scale-105 transition">
+                    <i class="fab fa-apple text-xl"></i> Download App
+                </button>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="px-12 py-16 grid grid-cols-1 md:grid-cols-3 gap-12 border-t mt-12">
+            <div>
+                <div class="flex items-center gap-2 mb-8">
+                    <div class="w-8 h-8 bg-black rounded-full flex items-center justify-center">
+                        <div class="w-4 h-4 border-2 border-white rounded-full"></div>
+                    </div>
+                    <span class="text-xl font-bold">Unique</span>
+                </div>
+                <div class="flex gap-6 text-sm text-gray-400">
+                    <a href="#" class="hover:text-black">Terms</a>
+                    <a href="#" class="hover:text-black">Privacy</a>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-8">
+                <div class="flex flex-col gap-4 text-sm font-medium text-gray-600">
+                    <a href="#" class="hover:text-black">About Us</a>
+                    <a href="#" class="hover:text-black">Cars</a>
+                </div>
+                <div class="flex flex-col gap-4 text-sm font-medium text-gray-600">
+                    <a href="#" class="hover:text-black">Futures</a>
+                    <a href="#" class="hover:text-black">Help</a>
+                </div>
+            </div>
+            <div>
+                <p class="font-bold mb-4">Subscribe to News</p>
+                <div class="relative">
+                    <input type="email" placeholder="Your e-mail" class="w-full bg-gray-50 rounded-full px-6 py-3 text-sm focus:outline-none focus:ring-1 focus:ring-black">
+                    <button class="absolute right-2 top-1.5 w-9 h-9 bg-black text-white rounded-full flex items-center justify-center">
+                        <i class="fas fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+</html>

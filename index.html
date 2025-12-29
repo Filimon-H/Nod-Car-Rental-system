@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nod Car Rent - Car Rental in Addis Ababa, Ethiopia</title>
+    <meta name="description" content="Rent a car in Addis Ababa with Nod Car Rent. Affordable prices, well-maintained vehicles, airport pickup available. Book now via WhatsApp or call us!">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            burgundy: '#7A1E2C',
+                            red: '#B3262D',
+                            orange: '#D97706',
+                            cream: '#F7F7F5',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+
+        .premium-card {
+            background: #ffffff;
+            border-radius: 24px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+
+        .car-float {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .bg-pattern {
+            background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #7A1E2C 0%, #B3262D 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #7A1E2C 0%, #B3262D 100%);
+        }
+
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #5A1620 0%, #8A1E24 100%);
+        }
+
+        .whatsapp-btn {
+            background: #25D366;
+        }
+
+        .whatsapp-btn:hover {
+            background: #1DA851;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="max-w-7xl mx-auto premium-card overflow-hidden bg-white min-h-screen">
+        
+        <!-- Navigation -->
+        <nav class="flex justify-between items-center px-6 md:px-12 py-6">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 bg-brand-burgundy rounded-full flex items-center justify-center">
+                    <i class="fas fa-tachometer-alt text-white text-sm"></i>
+                </div>
+                <div>
+                    <span class="text-xl font-bold text-brand-burgundy">nod</span><span class="text-lg font-medium text-gray-600">CAR RENT</span>
+                </div>
+            </div>
+            <div class="hidden md:flex gap-8 text-sm font-medium text-gray-600">
+                <a href="#fleet" class="hover:text-brand-burgundy transition">Cars</a>
+                <a href="#benefits" class="hover:text-brand-burgundy transition">Why Us</a>
+                <a href="#how" class="hover:text-brand-burgundy transition">How It Works</a>
+                <a href="#about" class="hover:text-brand-burgundy transition">About</a>
+                <a href="#contact" class="hover:text-brand-burgundy transition">Contact</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <a href="tel:+251911669414" class="hidden md:flex items-center gap-2 text-sm font-medium text-gray-600 hover:text-brand-burgundy">
+                    <i class="fas fa-phone"></i> +251 911 669414
+                </a>
+                <a href="#booking" class="btn-primary text-white px-5 py-2.5 rounded-full text-sm font-medium flex items-center gap-2 transition">
+                    Book Now
+                </a>
+            </div>
+            <!-- Mobile menu button -->
+            <button class="md:hidden text-gray-600" onclick="document.getElementById('mobileMenu').classList.toggle('hidden')">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden px-6 pb-4">
+            <div class="flex flex-col gap-4 text-sm font-medium text-gray-600">
+                <a href="#fleet" class="hover:text-brand-burgundy">Cars</a>
+                <a href="#benefits" class="hover:text-brand-burgundy">Why Us</a>
+                <a href="#how" class="hover:text-brand-burgundy">How It Works</a>
+                <a href="#about" class="hover:text-brand-burgundy">About</a>
+                <a href="#contact" class="hover:text-brand-burgundy">Contact</a>
+                <a href="tel:+251911669414" class="flex items-center gap-2 text-brand-burgundy">
+                    <i class="fas fa-phone"></i> +251 911 669414
+                </a>
+            </div>
+        </div>
+
+        <!-- Hero Section -->
+        <section class="relative px-6 md:px-12 pt-8 pb-16 bg-pattern">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                <div class="z-10">
+                    <span class="text-brand-orange font-semibold mb-2 block text-sm uppercase tracking-wide">Nod Car Rent</span>
+                    <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">
+                        <span class="gradient-text">Reliable Car Rental</span><br>
+                        <span class="text-gray-800">in Addis Ababa</span>
+                    </h1>
+                    <p class="text-gray-500 max-w-md text-lg leading-relaxed mb-8">
+                        Well-maintained vehicles at affordable prices. Airport pickup available. Book in minutes via WhatsApp or phone.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="https://wa.me/251911669414?text=Hello%20Nod%20Car%20Rent!%20I%20would%20like%20to%20book%20a%20car." 
+                           target="_blank"
+                           class="whatsapp-btn text-white px-6 py-3 rounded-full font-semibold flex items-center gap-2 transition hover:scale-105">
+                            <i class="fab fa-whatsapp text-xl"></i> Book via WhatsApp
+                        </a>
+                        <a href="tel:+251911669414" class="border-2 border-brand-burgundy text-brand-burgundy px-6 py-3 rounded-full font-semibold flex items-center gap-2 hover:bg-brand-burgundy hover:text-white transition">
+                            <i class="fas fa-phone"></i> Call Now
+                        </a>
+                    </div>
+                </div>
+                <div class="relative flex justify-center">
+                    <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&q=80&w=800" 
+                         alt="Premium rental car in Addis Ababa" 
+                         class="car-float drop-shadow-2xl rounded-2xl max-w-full">
+                </div>
+            </div>
+
+            <!-- Trust Stats -->
+            <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-brand-burgundy">500+</div>
+                    <div class="text-sm text-gray-500">Happy Customers</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-brand-burgundy">24/7</div>
+                    <div class="text-sm text-gray-500">Support Available</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-brand-burgundy">15+</div>
+                    <div class="text-sm text-gray-500">Vehicles in Fleet</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-brand-burgundy">5★</div>
+                    <div class="text-sm text-gray-500">Customer Rating</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Form Section -->
+        <section id="booking" class="px-6 md:px-12 py-16 bg-gray-50">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-10">
+                    <span class="text-xs font-bold tracking-widest text-brand-orange uppercase">Quick Booking</span>
+                    <h2 class="text-4xl font-bold mt-3 mb-4 text-gray-800">Reserve Your Car</h2>
+                    <p class="text-gray-500">Fill in your details and we'll get back to you within minutes</p>
+                </div>
+
+                <form id="bookingForm" class="glass-effect rounded-3xl p-8 shadow-lg">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Your Name *</label>
+                            <input type="text" id="name" required 
+                                   class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-burgundy focus:border-transparent"
+                                   placeholder="Enter your name">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Phone Number *</label>
+                            <input type="tel" id="phone" required 
+                                   class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-burgundy focus:border-transparent"
+                                   placeholder="+251 9XX XXX XXX">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Pickup Date *</label>
+                            <input type="date" id="pickupDate" required 
+                                   class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-burgundy focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Return Date *</label>
+                            <input type="date" id="returnDate" required 
+                                   class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-burgundy focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Car Type</label>
+                            <select id="carType" 
+                                    class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-burgundy focus:border-transparent">
+                                <option value="">Select car type</option>
+                                <option value="sedan">Sedan</option>
+                                <option value="suv">SUV</option>
+                                <option value="minivan">Minivan</option>
+                                <option value="pickup">Pickup Truck</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Pickup Location</label>
+                            <select id="location" 
+                                    class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-burgundy focus:border-transparent">
+                                <option value="office">Our Office (KW Mall)</option>
+                                <option value="airport">Bole International Airport</option>
+                                <option value="hotel">Hotel Delivery</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="mt-6">
+                        <label class="flex items-center gap-2 text-sm text-gray-600">
+                            <input type="checkbox" id="withDriver" class="rounded text-brand-burgundy focus:ring-brand-burgundy">
+                            I need a driver
+                        </label>
+                    </div>
+                    <div class="mt-8 flex flex-col sm:flex-row gap-4">
+                        <button type="submit" 
+                                class="btn-primary text-white px-8 py-4 rounded-full font-bold flex items-center justify-center gap-2 hover:scale-105 transition flex-1">
+                            <i class="fas fa-paper-plane"></i> Send Booking Request
+                        </button>
+                        <a href="https://wa.me/251911669414" target="_blank"
+                           class="whatsapp-btn text-white px-8 py-4 rounded-full font-bold flex items-center justify-center gap-2 hover:scale-105 transition">
+                            <i class="fab fa-whatsapp text-xl"></i> WhatsApp Instead
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Our Vehicle Fleet -->
+        <section id="fleet" class="px-6 md:px-12 py-20">
+            <div class="text-center mb-14">
+                <span class="text-xs font-bold tracking-widest text-brand-orange uppercase">Our Fleet</span>
+                <h2 class="text-4xl font-bold mt-3 mb-4 text-gray-800">Available Vehicles</h2>
+                <p class="text-gray-500 max-w-xl mx-auto">
+                    Choose from our selection of well-maintained vehicles. All cars are regularly serviced and cleaned.
+                </p>
+            </div>
+
+            <!-- Car Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Car 1 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition group">
+                    <div class="aspect-[4/3] overflow-hidden bg-gray-100">
+                        <img src="https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&q=80&w=600" 
+                             alt="Toyota Corolla" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2">Toyota Corolla</h3>
+                        <div class="flex gap-4 text-sm text-gray-500 mb-4">
+                            <span><i class="fas fa-user mr-1"></i> 5 Seats</span>
+                            <span><i class="fas fa-cog mr-1"></i> Auto</span>
+                            <span><i class="fas fa-snowflake mr-1"></i> AC</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-brand-burgundy font-bold text-xl">ETB 3,500</span>
+                                <span class="text-gray-400 text-sm">/day</span>
+                            </div>
+                            <a href="https://wa.me/251911669414?text=Hi!%20I%20want%20to%20book%20the%20Toyota%20Corolla" 
+                               target="_blank"
+                               class="btn-primary text-white px-4 py-2 rounded-full text-sm font-medium">
+                                Book Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Car 2 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition group">
+                    <div class="aspect-[4/3] overflow-hidden bg-gray-100">
+                        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&q=80&w=600" 
+                             alt="Toyota Land Cruiser" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2">Toyota Land Cruiser</h3>
+                        <div class="flex gap-4 text-sm text-gray-500 mb-4">
+                            <span><i class="fas fa-user mr-1"></i> 7 Seats</span>
+                            <span><i class="fas fa-cog mr-1"></i> Auto</span>
+                            <span><i class="fas fa-snowflake mr-1"></i> AC</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-brand-burgundy font-bold text-xl">ETB 8,000</span>
+                                <span class="text-gray-400 text-sm">/day</span>
+                            </div>
+                            <a href="https://wa.me/251911669414?text=Hi!%20I%20want%20to%20book%20the%20Toyota%20Land%20Cruiser" 
+                               target="_blank"
+                               class="btn-primary text-white px-4 py-2 rounded-full text-sm font-medium">
+                                Book Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Car 3 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition group">
+                    <div class="aspect-[4/3] overflow-hidden bg-gray-100">
+                        <img src="https://images.unsplash.com/photo-1609521263047-f8f205293f24?auto=format&fit=crop&q=80&w=600" 
+                             alt="Toyota Hilux" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2">Toyota Hilux</h3>
+                        <div class="flex gap-4 text-sm text-gray-500 mb-4">
+                            <span><i class="fas fa-user mr-1"></i> 5 Seats</span>
+                            <span><i class="fas fa-cog mr-1"></i> Manual</span>
+                            <span><i class="fas fa-snowflake mr-1"></i> AC</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-brand-burgundy font-bold text-xl">ETB 5,500</span>
+                                <span class="text-gray-400 text-sm">/day</span>
+                            </div>
+                            <a href="https://wa.me/251911669414?text=Hi!%20I%20want%20to%20book%20the%20Toyota%20Hilux" 
+                               target="_blank"
+                               class="btn-primary text-white px-4 py-2 rounded-full text-sm font-medium">
+                                Book Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Car 4 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition group">
+                    <div class="aspect-[4/3] overflow-hidden bg-gray-100">
+                        <img src="https://images.unsplash.com/photo-1606611013016-969c19ba27bb?auto=format&fit=crop&q=80&w=600" 
+                             alt="Toyota RAV4" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2">Toyota RAV4</h3>
+                        <div class="flex gap-4 text-sm text-gray-500 mb-4">
+                            <span><i class="fas fa-user mr-1"></i> 5 Seats</span>
+                            <span><i class="fas fa-cog mr-1"></i> Auto</span>
+                            <span><i class="fas fa-snowflake mr-1"></i> AC</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-brand-burgundy font-bold text-xl">ETB 5,000</span>
+                                <span class="text-gray-400 text-sm">/day</span>
+                            </div>
+                            <a href="https://wa.me/251911669414?text=Hi!%20I%20want%20to%20book%20the%20Toyota%20RAV4" 
+                               target="_blank"
+                               class="btn-primary text-white px-4 py-2 rounded-full text-sm font-medium">
+                                Book Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Car 5 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition group">
+                    <div class="aspect-[4/3] overflow-hidden bg-gray-100">
+                        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600" 
+                             alt="Hyundai Accent" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2">Hyundai Accent</h3>
+                        <div class="flex gap-4 text-sm text-gray-500 mb-4">
+                            <span><i class="fas fa-user mr-1"></i> 5 Seats</span>
+                            <span><i class="fas fa-cog mr-1"></i> Auto</span>
+                            <span><i class="fas fa-snowflake mr-1"></i> AC</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-brand-burgundy font-bold text-xl">ETB 3,000</span>
+                                <span class="text-gray-400 text-sm">/day</span>
+                            </div>
+                            <a href="https://wa.me/251911669414?text=Hi!%20I%20want%20to%20book%20the%20Hyundai%20Accent" 
+                               target="_blank"
+                               class="btn-primary text-white px-4 py-2 rounded-full text-sm font-medium">
+                                Book Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Car 6 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition group">
+                    <div class="aspect-[4/3] overflow-hidden bg-gray-100">
+                        <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&q=80&w=600" 
+                             alt="Toyota Hiace Minivan" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2">Toyota Hiace Minivan</h3>
+                        <div class="flex gap-4 text-sm text-gray-500 mb-4">
+                            <span><i class="fas fa-user mr-1"></i> 12 Seats</span>
+                            <span><i class="fas fa-cog mr-1"></i> Manual</span>
+                            <span><i class="fas fa-snowflake mr-1"></i> AC</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-brand-burgundy font-bold text-xl">ETB 6,500</span>
+                                <span class="text-gray-400 text-sm">/day</span>
+                            </div>
+                            <a href="https://wa.me/251911669414?text=Hi!%20I%20want%20to%20book%20the%20Toyota%20Hiace%20Minivan" 
+                               target="_blank"
+                               class="btn-primary text-white px-4 py-2 rounded-full text-sm font-medium">
+                                Book Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center">
+                <a href="https://wa.me/251911669414?text=Hi!%20I%20want%20to%20see%20all%20available%20cars" 
+                   target="_blank"
+                   class="px-8 py-3 border-2 border-brand-burgundy text-brand-burgundy rounded-full font-bold inline-flex items-center gap-2 hover:bg-brand-burgundy hover:text-white transition">
+                    Ask About More Cars <i class="fas fa-arrow-right text-xs"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Key Benefits -->
+        <section id="benefits" class="px-6 md:px-12 py-20 bg-gray-50">
+            <div class="mb-14">
+                <span class="text-xs font-bold tracking-widest text-brand-orange uppercase">Why Choose Us</span>
+                <h2 class="text-4xl font-bold mt-3 mb-4 text-gray-800">Key Benefits</h2>
+                <p class="text-gray-500 max-w-md">
+                    We're committed to making your car rental experience smooth and worry-free.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="p-8 bg-white rounded-[2rem] hover:shadow-xl transition cursor-default">
+                    <div class="w-14 h-14 bg-brand-burgundy/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-plane-arrival text-2xl text-brand-burgundy"></i>
+                    </div>
+                    <h4 class="font-bold text-lg leading-tight mb-2">Airport Pickup</h4>
+                    <p class="text-sm text-gray-500">We'll meet you at Bole International Airport</p>
+                </div>
+                <div class="p-8 bg-white rounded-[2rem] hover:shadow-xl transition cursor-default">
+                    <div class="w-14 h-14 bg-brand-burgundy/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-tools text-2xl text-brand-burgundy"></i>
+                    </div>
+                    <h4 class="font-bold text-lg leading-tight mb-2">Well-Maintained Cars</h4>
+                    <p class="text-sm text-gray-500">All vehicles are regularly serviced and cleaned</p>
+                </div>
+                <div class="p-8 bg-white rounded-[2rem] hover:shadow-xl transition cursor-default">
+                    <div class="w-14 h-14 bg-brand-burgundy/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fab fa-whatsapp text-2xl text-brand-burgundy"></i>
+                    </div>
+                    <h4 class="font-bold text-lg leading-tight mb-2">Fast WhatsApp Support</h4>
+                    <p class="text-sm text-gray-500">Get quick responses and easy booking via WhatsApp</p>
+                </div>
+                <div class="p-8 bg-white rounded-[2rem] hover:shadow-xl transition cursor-default">
+                    <div class="w-14 h-14 bg-brand-burgundy/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-tag text-2xl text-brand-burgundy"></i>
+                    </div>
+                    <h4 class="font-bold text-lg leading-tight mb-2">No Hidden Fees</h4>
+                    <p class="text-sm text-gray-500">Transparent pricing with no surprise charges</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works -->
+        <section id="how" class="px-6 md:px-12 py-20">
+            <div class="text-center mb-14">
+                <span class="text-xs font-bold tracking-widest text-brand-orange uppercase">Simple Process</span>
+                <h2 class="text-4xl font-bold mt-3 mb-4 text-gray-800">How It Works</h2>
+                <p class="text-gray-500 max-w-xl mx-auto">
+                    Renting a car with Nod Car Rent is quick and easy. Just follow these simple steps.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-brand-burgundy text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">1</div>
+                    <h4 class="font-bold text-lg mb-2">Choose Your Car</h4>
+                    <p class="text-sm text-gray-500">Browse our fleet and pick the vehicle that suits your needs</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-brand-burgundy text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">2</div>
+                    <h4 class="font-bold text-lg mb-2">Contact Us</h4>
+                    <p class="text-sm text-gray-500">Reach out via WhatsApp, phone, or the booking form</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-brand-burgundy text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">3</div>
+                    <h4 class="font-bold text-lg mb-2">Confirm & Pay</h4>
+                    <p class="text-sm text-gray-500">We'll confirm availability and arrange payment</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-brand-burgundy text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">4</div>
+                    <h4 class="font-bold text-lg mb-2">Pick Up & Drive</h4>
+                    <p class="text-sm text-gray-500">Collect your car from our office or airport pickup</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="px-6 md:px-12 py-20 bg-gray-50">
+            <div class="text-center mb-14">
+                <span class="text-xs font-bold tracking-widest text-brand-orange uppercase">Customer Reviews</span>
+                <h2 class="text-4xl font-bold mt-3 mb-4 text-gray-800">What Our Clients Say</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-3xl shadow-lg">
+                    <div class="flex gap-1 text-brand-orange mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6">"Excellent service! The car was clean and well-maintained. Airport pickup was on time. Highly recommend Nod Car Rent for visitors to Addis Ababa."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-brand-burgundy/20 rounded-full flex items-center justify-center">
+                            <i class="fas fa-user text-brand-burgundy"></i>
+                        </div>
+                        <div>
+                            <div class="font-bold">Michael T.</div>
+                            <div class="text-sm text-gray-500">Business Traveler</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-lg">
+                    <div class="flex gap-1 text-brand-orange mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6">"Very professional and responsive on WhatsApp. Got a great SUV for our family trip. The pricing was fair and transparent. Will use again!"</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-brand-burgundy/20 rounded-full flex items-center justify-center">
+                            <i class="fas fa-user text-brand-burgundy"></i>
+                        </div>
+                        <div>
+                            <div class="font-bold">Sarah K.</div>
+                            <div class="text-sm text-gray-500">Tourist from USA</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-lg">
+                    <div class="flex gap-1 text-brand-orange mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6">"I've been renting from Nod Car Rent for over a year now. Always reliable, always fair prices. The best car rental service in Addis Ababa!"</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-brand-burgundy/20 rounded-full flex items-center justify-center">
+                            <i class="fas fa-user text-brand-burgundy"></i>
+                        </div>
+                        <div>
+                            <div class="font-bold">Dawit A.</div>
+                            <div class="text-sm text-gray-500">Local Customer</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="px-6 md:px-12 py-20">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-xs font-bold tracking-widest text-brand-orange uppercase">About Us</span>
+                    <h2 class="text-4xl font-bold mt-3 mb-6 text-gray-800">Nod Car Rent</h2>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        Nod Car Rent is a trusted car rental service based in Addis Ababa, Ethiopia. We provide reliable, well-maintained vehicles for tourists, business travelers, and locals alike.
+                    </p>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Our mission is simple: to make car rental easy, affordable, and stress-free. Whether you need a compact sedan for city driving or a rugged SUV for exploring Ethiopia's beautiful landscapes, we have the right vehicle for you.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex items-center gap-2 text-sm text-gray-600">
+                            <i class="fas fa-check-circle text-brand-burgundy"></i> Licensed & Insured
+                        </div>
+                        <div class="flex items-center gap-2 text-sm text-gray-600">
+                            <i class="fas fa-check-circle text-brand-burgundy"></i> Local Expertise
+                        </div>
+                        <div class="flex items-center gap-2 text-sm text-gray-600">
+                            <i class="fas fa-check-circle text-brand-burgundy"></i> Flexible Rentals
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&q=80&w=600" 
+                         alt="Nod Car Rent team" 
+                         class="rounded-3xl shadow-xl">
+                    <div class="absolute -bottom-6 -left-6 bg-brand-burgundy text-white p-6 rounded-2xl shadow-lg">
+                        <div class="text-3xl font-bold">5+</div>
+                        <div class="text-sm opacity-80">Years of Service</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="px-6 md:px-12 py-20 bg-gray-50">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div>
+                    <span class="text-xs font-bold tracking-widest text-brand-orange uppercase">Get In Touch</span>
+                    <h2 class="text-4xl font-bold mt-3 mb-6 text-gray-800">Contact Us</h2>
+                    <p class="text-gray-600 mb-8">
+                        Have questions? Need a custom quote? We're here to help. Reach out via any of the methods below.
+                    </p>
+
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-brand-burgundy/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-map-marker-alt text-brand-burgundy"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold mb-1">Office Address</div>
+                                <div class="text-gray-600">Around St. Gabriel Hospital<br>KW Mall, 3rd Floor, #310<br>Addis Ababa, Ethiopia</div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-brand-burgundy/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-phone text-brand-burgundy"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold mb-1">Phone Numbers</div>
+                                <div class="text-gray-600">
+                                    <a href="tel:+251911669414" class="hover:text-brand-burgundy">+251 911 669414</a><br>
+                                    <a href="tel:+251911257351" class="hover:text-brand-burgundy">+251 911 257351</a><br>
+                                    <span class="text-sm text-gray-400">Office: </span><a href="tel:+251116673267" class="hover:text-brand-burgundy">+251 116 673267</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-brand-burgundy/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-envelope text-brand-burgundy"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold mb-1">Email</div>
+                                <div class="text-gray-600">
+                                    <a href="mailto:nodcarrent@gmail.com" class="hover:text-brand-burgundy">nodcarrent@gmail.com</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fab fa-whatsapp text-green-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold mb-1">WhatsApp (Fastest)</div>
+                                <div class="text-gray-600">
+                                    <a href="https://wa.me/251911669414" target="_blank" class="hover:text-green-600">+251 911 669414</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="bg-white rounded-3xl p-8 shadow-lg h-full">
+                        <h3 class="font-bold text-xl mb-6">Send Us a Message</h3>
+                        <form id="contactForm" class="space-y-4">
+                            <div>
+                                <input type="text" placeholder="Your Name" required
+                                       class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-burgundy">
+                            </div>
+                            <div>
+                                <input type="email" placeholder="Your Email" required
+                                       class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-burgundy">
+                            </div>
+                            <div>
+                                <input type="tel" placeholder="Your Phone"
+                                       class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-burgundy">
+                            </div>
+                            <div>
+                                <textarea placeholder="Your Message" rows="4" required
+                                          class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-burgundy resize-none"></textarea>
+                            </div>
+                            <button type="submit" 
+                                    class="btn-primary text-white px-6 py-3 rounded-full font-bold w-full hover:scale-105 transition">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="p-6 md:p-12">
+            <div class="bg-gradient-to-r from-brand-burgundy to-brand-red text-white rounded-[2rem] md:rounded-[3rem] p-10 md:p-16 text-center relative overflow-hidden">
+                <div class="absolute inset-0 opacity-10 bg-pattern"></div>
+                <h2 class="text-3xl md:text-5xl font-bold mb-4 relative">Ready to Hit the Road?</h2>
+                <p class="text-white/80 mb-8 max-w-md mx-auto relative">Book your car today and explore Addis Ababa and beyond with Nod Car Rent</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center relative">
+                    <a href="https://wa.me/251911669414?text=Hello!%20I%20want%20to%20book%20a%20car%20with%20Nod%20Car%20Rent" 
+                       target="_blank"
+                       class="whatsapp-btn text-white px-8 py-4 rounded-full font-bold flex items-center justify-center gap-3 hover:scale-105 transition">
+                        <i class="fab fa-whatsapp text-2xl"></i> Book via WhatsApp
+                    </a>
+                    <a href="tel:+251911669414" 
+                       class="bg-white text-brand-burgundy px-8 py-4 rounded-full font-bold flex items-center justify-center gap-3 hover:scale-105 transition">
+                        <i class="fas fa-phone"></i> Call +251 911 669414
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="px-6 md:px-12 py-12 border-t">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="w-10 h-10 bg-brand-burgundy rounded-full flex items-center justify-center">
+                            <i class="fas fa-tachometer-alt text-white text-sm"></i>
+                        </div>
+                        <div>
+                            <span class="text-xl font-bold text-brand-burgundy">nod</span><span class="text-lg font-medium text-gray-600">CAR RENT</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-gray-500 mb-4">Your trusted car rental partner in Addis Ababa, Ethiopia.</p>
+                    <div class="flex gap-4">
+                        <a href="https://wa.me/251911669414" target="_blank" class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center text-gray-600 hover:bg-green-500 hover:text-white transition">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="mailto:nodcarrent@gmail.com" class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center text-gray-600 hover:bg-brand-burgundy hover:text-white transition">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="tel:+251911669414" class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center text-gray-600 hover:bg-brand-burgundy hover:text-white transition">
+                            <i class="fas fa-phone"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-4">Quick Links</h4>
+                    <div class="flex flex-col gap-2 text-sm text-gray-600">
+                        <a href="#fleet" class="hover:text-brand-burgundy">Our Cars</a>
+                        <a href="#benefits" class="hover:text-brand-burgundy">Why Choose Us</a>
+                        <a href="#how" class="hover:text-brand-burgundy">How It Works</a>
+                        <a href="#about" class="hover:text-brand-burgundy">About Us</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-4">Services</h4>
+                    <div class="flex flex-col gap-2 text-sm text-gray-600">
+                        <span>Daily Rentals</span>
+                        <span>Weekly Rentals</span>
+                        <span>Airport Pickup</span>
+                        <span>With Driver</span>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-4">Contact</h4>
+                    <div class="flex flex-col gap-2 text-sm text-gray-600">
+                        <span><i class="fas fa-phone mr-2 text-brand-burgundy"></i> +251 911 669414</span>
+                        <span><i class="fas fa-envelope mr-2 text-brand-burgundy"></i> nodcarrent@gmail.com</span>
+                        <span><i class="fas fa-map-marker-alt mr-2 text-brand-burgundy"></i> KW Mall, Addis Ababa</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t mt-8 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-gray-500">© 2024 Nod Car Rent. All rights reserved.</p>
+                <div class="flex gap-6 text-sm text-gray-500">
+                    <a href="#" class="hover:text-brand-burgundy">Terms & Conditions</a>
+                    <a href="#" class="hover:text-brand-burgundy">Privacy Policy</a>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <script>
+        // Set minimum date for date inputs to today
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById('pickupDate').setAttribute('min', today);
+        document.getElementById('returnDate').setAttribute('min', today);
+
+        // Update return date min when pickup date changes
+        document.getElementById('pickupDate').addEventListener('change', function() {
+            document.getElementById('returnDate').setAttribute('min', this.value);
+            if (document.getElementById('returnDate').value < this.value) {
+                document.getElementById('returnDate').value = this.value;
+            }
+        });
+
+        // Handle booking form submission - redirect to WhatsApp
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const pickupDate = document.getElementById('pickupDate').value;
+            const returnDate = document.getElementById('returnDate').value;
+            const carType = document.getElementById('carType').value || 'Any';
+            const location = document.getElementById('location').options[document.getElementById('location').selectedIndex].text;
+            const withDriver = document.getElementById('withDriver').checked ? 'Yes' : 'No';
+
+            const message = `Hello Nod Car Rent!
+
+I would like to book a car:
+
+*Name:* ${name}
+*Phone:* ${phone}
+*Pickup Date:* ${pickupDate}
+*Return Date:* ${returnDate}
+*Car Type:* ${carType}
+*Pickup Location:* ${location}
+*Need Driver:* ${withDriver}
+
+Please confirm availability. Thank you!`;
+
+            const whatsappUrl = `https://wa.me/251911669414?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank');
+        });
+
+        // Handle contact form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon. For faster response, please contact us via WhatsApp.');
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
